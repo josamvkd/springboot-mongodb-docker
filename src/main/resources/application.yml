@@ -1,0 +1,8 @@
+spring:
+  data:
+    mongodb:
+      host: josamtechiemongodb
+      port: 27017
+      database: Book
+
+

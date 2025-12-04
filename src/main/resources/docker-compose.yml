@@ -1,0 +1,20 @@
+version: "3"
+
+services:
+
+  josamtechiemongodb:
+    image: mongo:latest
+    container_name: josamtechiemongodb
+    ports:
+      - "27017:27017"
+
+  springboot-mongodb:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: springboot-mongodb:1.0
+    container_name: springboot-mongodb
+    ports:
+      - "8080:8080"
+    depends_on:
+      - josamtechiemongodb
